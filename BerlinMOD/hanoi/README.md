@@ -98,17 +98,18 @@ psql -h localhost -p 5432 -U dbowner -d hanoi \
 
 | Scale Factor | Vehicles | Days | Trips | File | Size |
 |--------------|---------:|-----:|------:|-----|-----:|
-| SF 0.001 |   63  | 3 |  549   | [hanoi_sf0.001.zip](https://drive.google.com/file/d/1qXMZjtqN-9fzv0YV6OQWHUCMEkQdPdW6/view?usp=drive_link) | 114.1 MB  |
-| SF 0.002 |   89  | 3 |  758   | [hanoi_sf0.002.zip](https://drive.google.com/file/d/1a9UE57xue8jAIPrMhLfvFkHxg4z5g7dg/view?usp=drive_link) | 121.5 MB  |
-| SF 0.005 |   141 | 4 |  1,620 | [hanoi_sf0.005.zip](https://drive.google.com/file/d/1eSQE-6J0gBtgxi6CG7S88vLH7_GQ0Y3N/view?usp=drive_link) | 190.2 MB |
-| SF 0.01 |   200 | 5 |  2,903 | [hanoi_sf0.01.zip](https://drive.google.com/file/d/1m2-Uo-sdRxDR_qh7JhbW2Vso86OugX3J/view?usp=drive_link) | 294.5 MB |
-| SF 0.02 |   283 | 6 |  4,641 | [hanoi_sf0.02.zip](https://drive.google.com/file/d/1uSdHOue08rGJ0wJmAnePrqPutUtIBTma/view?usp=drive_link) | 401.3 MB |
-| SF 0.05 |   447 | 8 |  9,491 | [hanoi_sf0.05.zip](https://drive.google.com/file/d/1gxSPgp1jf9vGd7SeWm_WPzSz71PLcOqu/view?usp=drive_link) | 716.5 MB |
-| SF 0.1  |   632 | 11 | 18,910 | [hanoi_sf0.1.zip](https://drive.google.com/file/d/1HOu7QbWKgXMfuebVt0bXHhLovgi7E8xz/view?usp=drive_link) | 1.37 GB |
-| SF 0.2 |   894 | 15 |  35,319 | [hanoi_sf0.2.zip](https://drive.google.com/file/d/1Q1UUkrevSpVvtksPOis3ff1iHthOhuD7/view?usp=drive_link) | 2.42 GB |
-| SF 0.5 |   1414 | 22 | 81,584 | [hanoi_sf0.5.zip](https://drive.google.com/file/d/1J-7b8cUmD-pA08RJ-GuOoGlS1bUyvySe/view?usp=drive_link) | 5.53 GB|
+| SF 0.001 |   63  | 3 |  549   | [hanoi_sf0.001.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.001.zip) | 114.1 MB  |
+| SF 0.002 |   89  | 3 |  758   | [hanoi_sf0.002.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.002.zip) | 121.5 MB  |
+| SF 0.005 |   141 | 4 |  1,620 | [hanoi_sf0.005.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.005.zip) | 190.2 MB |
+| SF 0.01 |   200 | 5 |  2,903 | [hanoi_sf0.01.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.01.zip) | 294.5 MB |
+| SF 0.02 |   283 | 6 |  4,641 | [hanoi_sf0.02.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.02.zip) | 401.3 MB |
+| SF 0.05 |   447 | 8 |  9,491 | [hanoi_sf0.05.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.05.zip) | 716.5 MB |
+| SF 0.1  |   632 | 11 | 18,910 | [hanoi_sf0.1.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.1.zip) | 1.37 GB |
+| SF 0.2 |   894 | 15 |  35,319 | [hanoi_sf0.2.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.2.zip) | 2.42 GB |
+| SF 0.5 |   1414 | 22 | 81,584 | [hanoi_sf0.5.zip](https://docs.mobilitydb.com/pub/hanoi_sf0.5.zip) | 5.53 GB|
 
 The trips of June 1, 2020 at the scale factor 0.001 as GeoJSON:
-[trips_2020-06-01.geojson](https://drive.google.com/file/d/1ufBxG5fxA3d3GZpcf2ZTmUjn6rGfhjoE/view?usp=drive_link).
+[trips_2020-06-01.geojson](https://docs.mobilitydb.com/pub/trips_2020-06-01.geojson) (34.9 MB, 161 trips).
 The districts as GeoJSON:
-[municipalities.geojson](https://drive.google.com/file/d/10YK6LVMHq6SvcPvQMuQqQGsm42FOFnYD/view?usp=drive_link).
+[municipalities.geojson](https://docs.mobilitydb.com/pub/municipalities.geojson) (0.6 MB, 30 districts).
+Both are what `export_geojson.sql` writes, as section 3 runs it, from the data of `hanoi_sf0.001.zip`.
